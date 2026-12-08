@@ -1,0 +1,254 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html{
+    scroll-behavior:smooth;
+    scroll-padding-top: 60px;
+}
+
+body {
+    background-color: hsl(33, 17%, 92%);
+    font-family: Segoe UI;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: hsl(33, 20%, 96%);
+    color: hsl(33, 18%, 16%);
+    text-decoration: none;
+    display: inline-flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 5px 10px;
+    border-bottom: 2px solid hsl(33, 18%, 82%);
+    border-radius: 4px;
+}
+
+.left-nav {
+    align-items: center;
+}
+
+.right-nav {
+    gap: 5px;
+    align-items: center;
+    display: inline-flex;
+}
+
+.right-nav a {
+    text-decoration: none;
+    color: hsl(33, 18%, 16%);
+    transition: 0.25s;
+}
+
+.contact {
+    display: inline-flex;
+    gap: 4px;
+    align-items: center;
+}
+
+.divider {
+    height: 21px;
+    background-color: hsl(33, 18%, 82%);
+    width: 2px;
+}
+
+.interaction {
+    gap: 20px;
+    display: flex;
+}
+
+.interaction a:hover {
+    color: hsl(33, 15%, 83%);
+}
+
+.icon a:hover {
+    background-color: hsl(33, 15%, 86%);
+    border-radius: 50%;
+    padding: 2px 4px;
+
+}
+
+.welcome-section {
+    text-align: center;
+    padding: 50px;
+    border-bottom: 2px solid hsl(33, 18%, 82%);
+    border-radius: 4px;
+}
+
+.hero {
+    border: 3px solid hsl(33, 18%, 82%);
+    border-radius: 8px;
+    padding: 18px;
+    display: block;
+    margin: 20px auto;
+    width: 55%;
+}
+
+.hero h2 {
+    text-align: center;
+}
+
+.hero-row {
+    display: flex;
+    align-items: center;
+}
+
+.left {
+    display: flex;
+    flex: 1;
+}
+
+.right {
+    width: 35%;
+}
+
+.right img {
+    width: 100%;
+    height: auto;
+    display: block;
+    padding-top: 10px;
+}
+
+.services h2 {
+    text-align: center;
+    text-decoration: underline;
+}
+
+.Make-Up {
+    border: 3px solid hsl(33, 18%, 82%);
+    border-radius: 8px;
+    padding: 18px;
+    display: block;
+    width: 35%;
+    margin-top: 20px;
+    margin-left: 5%;
+}
+
+.Make-Up h3 {
+    text-align: center;
+}
+
+.Facial {
+    border: 3px solid hsl(33, 18%, 82%);
+    border-radius: 8px;
+    padding: 18px;
+    display: block;
+    width: 35%;
+    margin: 10px auto;
+}
+
+.Facial h3 {
+    text-align: center;
+}
+
+.Hair {
+    display: flex;
+    border: 3px solid hsl(33, 18%, 82%);
+    border-radius: 8px;
+    padding: 18px;
+    display: block;
+    width: 35%;
+    margin-top: 10px;
+    margin-left: 60%;
+
+}
+
+.Hair {
+    text-align: center;
+}
+
+.booking {
+    border: 3px solid hsl(33, 18%, 82%);
+    border-radius: 8px;
+    text-align: center;
+    margin: 20px auto;
+    width: 65%;
+}
+.contact{
+    align-items: center;
+}
+.contact a{
+    color: hsl(33, 18%, 16%);
+    transition: 0.25s;
+}
+.map-box h3{
+    color: hsl(33, 18%, 16%);
+    padding-top: 20px;
+    display: flex;
+    justify-content: center;
+}
+.map-box iframe {
+    border-radius: 8px;
+    display: block;
+    width:90%;
+    max-width:800px;
+    margin: 20px auto;
+    height: 280px;
+    border: 0;
+}
+
+footer {
+    text-decoration: none;
+    display: inline-flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 5px 10px;
+    border: 2px solid hsl(33, 18%, 82%);
+    border-radius: 4px;
+}
+
+footer a {
+    text-decoration: none;
+    color: hsl(33, 18%, 16%);
+    transition:0.25s;
+}
+ footer a:hover {
+    color: hsl(33, 15%, 83%);
+}
+.contact a:hover{
+    background-color: hsl(33, 15%, 86%);
+        border-radius: 50%;
+        padding: 2px 4px;
+}
+@media (max-width: 768px) {
+    header {
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 10px 14px;
+        font-size:14px;
+    }
+    .welcome-section{
+        width:90%;
+    }
+
+    .hero, .booking, .Facial, .Hair, .Make-Up, .hero-row {
+        width: 90%;
+        height: auto;
+        margin: 16px auto;
+        flex-direction: column;
+    }
+
+    .left, .right{
+        height: auto;
+        width: 100%;
+    }
+    h1{
+        font-size:28px;
+    }
+    h2{
+        font-size: 22px;
+    }
+    p{
+        font-size:16px;
+    }
+    footer{
+        flex-wrap: wrap;
+        display:flex;
+        gap:12px;
+        justify-content: center;
+    }
+}
